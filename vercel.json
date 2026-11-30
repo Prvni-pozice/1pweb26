@@ -3535,6 +3535,26 @@
       "source": "/blog/akce-a-prednasky/roadshow-2025-digitalni-nastroje-pro-efektivni-vyrobu/",
       "destination": "/blog/akce-a-prednasky/",
       "permanent": true
+    },
+    {
+      "source": "/blog/webove-aplikace/claude-opus-5",
+      "destination": "/blog/ai-ve-firmach/claude-opus-5/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/webove-aplikace/claude-opus-5/",
+      "destination": "/blog/ai-ve-firmach/claude-opus-5/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/webove-aplikace/kimi-k3",
+      "destination": "/blog/ai-ve-firmach/kimi-k3/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/webove-aplikace/kimi-k3/",
+      "destination": "/blog/ai-ve-firmach/kimi-k3/",
+      "permanent": true
     }
   ],
   "headers": [
