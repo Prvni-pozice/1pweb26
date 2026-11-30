@@ -18,7 +18,7 @@ interface Props {
 }
 const {
   title = 'První pozice — Vaše data. Vaše AI. Vaše pravidla.',
-  description = 'Lokální internetová agentura. Weby, e-shopy a aplikace — a posun dál pomocí AI nástrojů a agentů. Rychleji, chytřeji, měřitelně.',
+  description = 'Agentura z Pelhřimova od roku 1999. Weby, e-shopy, webové aplikace i celé systémy s AI automatizacemi a agenty — pro Vysočinu i celou ČR.',
   ogImage,
   ogType = 'website',
   jsonLd: pageJsonLd = [],
@@ -51,9 +51,28 @@ const org = {
   url: 'https://www.prvni-pozice.com',
   telephone: '+420775387231',
   email: 'podpora@prvni-pozice.com',
-  description: 'Lokální internetová agentura. Weby, e-shopy a aplikace — a posun dál pomocí AI nástrojů a agentů.',
+  legalName: 'První pozice, s.r.o.',
+  description: 'Internetová agentura z Pelhřimova. Weby, e-shopy, webové aplikace a celé systémy včetně AI automatizací a agentů — pro Pelhřimov, Jihlavu, Vysočinu i celou ČR.',
   image: 'https://www.prvni-pozice.com/img/hero/hero-1.webp',
-  areaServed: 'CZ',
+  logo: 'https://www.prvni-pozice.com/assets/logo-1p-white-sm.webp',
+  foundingDate: '1999',
+  vatID: 'CZ29136334',
+  // Provozovna v Pelhřimově je to, co hledají lokální dotazy; právní sídlo je v Praze.
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Skrýšov 78',
+    addressLocality: 'Pelhřimov',
+    postalCode: '393 01',
+    addressRegion: 'Kraj Vysočina',
+    addressCountry: 'CZ',
+  },
+  areaServed: [
+    { '@type': 'City', name: 'Pelhřimov' },
+    { '@type': 'City', name: 'Jihlava' },
+    { '@type': 'AdministrativeArea', name: 'Kraj Vysočina' },
+    { '@type': 'Country', name: 'Česko' },
+  ],
+  knowsAbout: ['tvorba webových stránek', 'e-shopy', 'webové aplikace', 'informační systémy', 'AI automatizace', 'AI agenti', 'SEO'],
   knowsLanguage: 'cs',
 };
 const jsonLd = {

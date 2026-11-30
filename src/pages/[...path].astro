@@ -106,7 +106,8 @@ const articleLd = node.type === 'article' ? {
   mainEntityOfPage: new URL(pathKey, Astro.site).href,
   publisher: { '@id': 'https://www.prvni-pozice.com/#org' },
 } : null;
-const pageJsonLd = articleLd ? [breadcrumbLd, articleLd] : [breadcrumbLd];
+// Uzel může nést vlastní JSON-LD (pole `ld` v site.json) — např. Service + FAQ na lokální stránce.
+const pageJsonLd = [breadcrumbLd, ...(articleLd ? [articleLd] : []), ...(node.ld || [])];
 
 // Při sdílení odkazu má vyskočit náhledovka té stránky, ne pořád hero z titulky.
 const ogImage = node.thumb ? new URL(node.thumb, Astro.site).href : undefined;
