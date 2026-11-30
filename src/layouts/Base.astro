@@ -66,10 +66,11 @@ const org = {
     addressRegion: 'Kraj Vysočina',
     addressCountry: 'CZ',
   },
-  // Osobně: Vysočina a okolí. Na dálku: velká města, kde máme klienty.
+  // Osobně: Vysočina a okolí + východní Čechy (Pardubice–Náchod). Na dálku: velká města, kde máme klienty.
   areaServed: [
     ...['Pelhřimov', 'Jihlava', 'Humpolec', 'Pacov', 'Kamenice nad Lipou', 'Havlíčkův Brod', 'Třebíč', 'Tábor', 'Jindřichův Hradec',
-      'Praha', 'Brno', 'Ostrava', 'Olomouc', 'Hradec Králové', 'Pardubice', 'Jaroměř'].map((name) => ({ '@type': 'City', name })),
+      'Pardubice', 'Hradec Králové', 'Jaroměř', 'Náchod',
+      'Praha', 'Brno', 'Ostrava', 'Olomouc'].map((name) => ({ '@type': 'City', name })),
     { '@type': 'AdministrativeArea', name: 'Kraj Vysočina' },
     { '@type': 'Country', name: 'Česko' },
   ],
